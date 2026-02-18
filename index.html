@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Focus Events</title>
+    <script>
+      function show(text) {
+        document.getElementById("output").innerText = text;
+      }
+    </script>
+  </head>
+  <body>
+    <input
+      type="text"
+      onfocus="show('Focused')"
+      onblur="show('Blurred')"
+      placeholder="Click Here"
+    />
+    <p id="output"></p>
+  </body>
+</html>
